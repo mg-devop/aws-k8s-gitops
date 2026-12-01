@@ -1,7 +1,0 @@
-apiVersion: v1
-kind: ConfigMap
-metadata:
-  name: lab-cm
-  namespace: lab-test
-data:
-  hello: world
